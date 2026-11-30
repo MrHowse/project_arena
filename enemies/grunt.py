@@ -6,10 +6,10 @@ class Grunt(Enemy):
     NAME = "Grunt"
     AUTHOR = "Starter kit"
     THREAT = 1
-    MAX_HP = 30
+    MAX_HP = 30000
     SPEED = 80
     DAMAGE = 8
-    RADIUS = 13
+    RADIUS = 130
     COLOUR = (190, 20, 27)
 
     def think(self, world, dt):

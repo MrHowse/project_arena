@@ -8,11 +8,11 @@ class Archer(Enemy):
     NAME = "Archer"
     AUTHOR = "Starter kit"
     THREAT = 1
-    MAX_HP = 20
-    SPEED = 60
+    MAX_HP = 200000000
+    SPEED = 300
     DAMAGE = 6
     RANGED = True               # costs 4 budget points, because range is powerful
-    RADIUS = 12
+    RADIUS = 100
     COLOUR = (84, 137, 48)
 
     TOO_CLOSE = 170             # back away inside this distance

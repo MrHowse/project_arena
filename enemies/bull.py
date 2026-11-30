@@ -14,10 +14,10 @@ class Bull(Enemy):
     NAME = "Bull"
     AUTHOR = "Starter kit"
     THREAT = 2
-    MAX_HP = 60
+    MAX_HP = 60000
     SPEED = 70
     DAMAGE = 14
-    RADIUS = 17
+    RADIUS = 170
     COLOUR = (109, 45, 0)
     SCORE = 25
 
